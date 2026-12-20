@@ -4,12 +4,9 @@ Tells you whether a piece of Python code is patched against an injection bug —
 by actually FIRING the exploit at it inside a throwaway, fully isolated
 container and reporting what really happened, with execution traces.
 
-The engine ships as compiled bytecode only (no source). You run one command.
-
-
 REQUIREMENTS
 ------------
-- Docker (Docker Engine on Linux, or Docker Desktop on macOS / Windows).
+- Docker 
 - Nothing else. Python and all dependencies live inside the image.
 
 
@@ -23,7 +20,7 @@ GETTING STARTED
      ./run.sh --help                            full usage
      ./run.sh --scope                           what it covers + its limits
      ./run.sh --self-test                        built-in self-check (prints OK)
-     ./run.sh --compare vuln.py repaired.py      differential proof (strongest)
+     ./run.sh --compare vuln.py repaired.py      differential proof 
 
    The FIRST run builds the image automatically (one-time, ~1 min). After that
    each run is instant.
