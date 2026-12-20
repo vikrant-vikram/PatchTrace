@@ -66,7 +66,7 @@ A JSON report with:
 Exit codes:  patched / patch_confirmed = 0,  not_patched = 1,  inconclusive = 2.
 
 
-SCOPE (short)
+SCOPE
 -------------
 Covers one Python function at a time, for these sinks:
   PATH traversal, XSS, SQL injection, COMMAND/SHELL injection, open REDIRECT,
