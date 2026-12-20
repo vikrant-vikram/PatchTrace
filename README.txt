@@ -1,4 +1,4 @@
-PatchTrace PoV  (Dockerized real-fire edition)
+PatchTrace PoV
 ===============================================
 Tells you whether a piece of Python code is patched against an injection bug —
 by actually FIRING the exploit at it inside a throwaway, fully isolated
